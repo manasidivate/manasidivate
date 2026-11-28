@@ -3,7 +3,7 @@
 
 # Hi, I'm Manasi Divate 👋
 
-**Computer Science & Engineering Undergraduate | AI & Machine Learning Enthusiast**
+**Computer Science & Engineering Undergraduate | Artificial Intelligence & Machine Learning**
 
 </div>
 
