@@ -29,7 +29,7 @@ I'm a Computer Science and Engineering undergraduate interested in Artificial In
 
 ### AI-Based Digital Payment Fraud and Risk Analyzer — SecureWith.AI
 
-A full-stack academic project that uses an XGBoost-based machine learning model to assess digital payment transaction risk. The application combines transaction and behavioural indicators to generate risk scores and support OTP-based verification workflows.
+An AI-powered full-stack project that uses an XGBoost-based machine learning model to assess digital payment transaction risk. The application combines transaction and behavioural indicators to generate risk scores and support OTP-based verification workflows.
 
 **Key Technologies:** Python, XGBoost, scikit-learn, Flask, Node.js, Express.js, SQLite, HTML, CSS, JavaScript.
 
