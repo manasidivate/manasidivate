@@ -3,53 +3,28 @@
 
 # Hi, I'm Manasi Divate 👋
 
-**CSE Student | Software Development**
-
-*Python · Backend Development · Software Engineering*
+**Computer Science & Engineering Undergraduate | AI & Machine Learning Enthusiast**
 
 </div>
 
-I'm a Computer Science undergraduate with hands-on experience building software applications, particularly in Python and backend development. I enjoy understanding how applications work end-to-end and applying software engineering concepts through practical projects.
+I'm a Computer Science and Engineering undergraduate interested in Artificial Intelligence and its applications to real-world problems. Through academic projects, I have gained practical exposure to machine learning, particularly in fraud detection, feature engineering and transaction risk analysis. I'm interested in exploring intelligent systems, multimodal AI and emerging AI technologies through hands-on projects and research.
 
 ## 🎯 Areas of Interest
 
-- Python-based application development and backend engineering
-- Building practical software solutions with clean, maintainable code
-- Software architecture and system design
+- Artificial Intelligence and Machine Learning
+- Vision-Language Models (VLMs) and Multimodal AI
+- Visual Understanding and Image-Language Reasoning
+- Applied AI for Real-World Problems
 
 ## 🛠️ Technical Skills
 
-- **Language:** Python
-- **Backend:** Flask, REST API fundamentals
-- **Databases:** PostgreSQL, MySQL, SQL
-- **ORM:** SQLAlchemy
-- **Caching & Background Processing:** Redis, Redis Queue (RQ)
-- **Development & Deployment:** Git, GitHub, Gunicorn, Supervisor
-- **Other Tools:** Docker
-
-## 🚀 Featured Projects
-
-### 1. URL Shortener + Click Analytics
-
-A backend-focused web application built with Flask and PostgreSQL for URL shortening, fast redirects, asynchronous click-event processing, and per-link analytics.
-
-**Key features**
-- Unique Base62 short-code generation backed by PostgreSQL sequences
-- Redis caching for faster URL redirects
-- Asynchronous click-event processing using Redis Queue (RQ)
-- Click analytics covering total clicks, unique visitors, top countries and referrers, and trends over the last seven days
-- URL lifecycle management, including custom aliases, expiration, deactivation/reactivation, and QR code generation
-
-**Links:** [GitHub Repository](https://github.com/manasidivate/URL-Shortener-Click-Analytics) · [Live Demo](https://url-shortener-click-analytics.onrender.com/)
-
-### 2. Student Grade Management System CLI
-
-A Python command-line application for managing student records, marks, averages, grades, and reports. Improved through reusable logic, input validation, cleaner control flow, and JSON-based persistent storage.
-
-**Link:** [GitHub Repository](https://github.com/manasidivate/01_student_grade_management_cli)
+- **Programming Languages:** Python, JavaScript
+- **AI & Machine Learning:** XGBoost, scikit-learn, pandas, NumPy
+- **Backend Development:** Flask, Node.js, Express.js, REST APIs
+- **Databases:** SQLite, SQL
+- **Frontend:** HTML, CSS
+- **Tools:** Git, GitHub, VS Code
 
 ## 🤝 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/manasi-d-648a30401/)
-
-I enjoy building practical software solutions and applying software engineering concepts through hands-on projects.
