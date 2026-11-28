@@ -25,6 +25,12 @@ I'm a Computer Science and Engineering undergraduate interested in Artificial In
 - **Frontend:** HTML, CSS
 - **Tools:** Git, GitHub, VS Code
 
-## 🤝 Connect With Me
+## 🚀 Featured Project
 
-- [LinkedIn](https://www.linkedin.com/in/manasi-d-648a30401/)
+### AI-Based Digital Payment Fraud and Risk Analyzer — SecureWith.AI
+
+A full-stack academic project that uses an XGBoost-based machine learning model to assess digital payment transaction risk. The application combines transaction and behavioural indicators to generate risk scores and support OTP-based verification workflows.
+
+**Key Technologies:** Python, XGBoost, scikit-learn, Flask, Node.js, Express.js, SQLite, HTML, CSS, JavaScript.
+
+**[GitHub Repository](https://github.com/manasidivate/AI_Based_Real_Time_Digital_Payment_Risk_And_Fraud_Analyzer)**
