@@ -7,7 +7,7 @@
 
 </div>
 
-I'm a Computer Science and Engineering undergraduate interested in Artificial Intelligence and its applications to real-world problems. Through academic projects, I have gained practical exposure to machine learning, particularly in fraud detection, feature engineering and transaction risk analysis. I'm interested in exploring intelligent systems, multimodal AI and emerging AI technologies through hands-on projects and research.
+I'm a Computer Science and Engineering undergraduate interested in Artificial Intelligence and its applications to real-world problems. Through projects, I have gained practical exposure to machine learning, particularly in fraud detection, feature engineering and transaction risk analysis. I'm interested in exploring intelligent systems, multimodal AI and emerging AI technologies through hands-on projects and research.
 
 ## 🎯 Areas of Interest
 
