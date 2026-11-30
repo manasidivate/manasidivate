@@ -41,9 +41,15 @@ A backend-focused web application built with Flask and PostgreSQL for URL shorte
 - Click analytics covering total clicks, unique visitors, top countries and referrers, and trends over the last seven days
 - URL lifecycle management, including custom aliases, expiration, deactivation/reactivation, and QR code generation
 
+**Links:** [GitHub Repository](https://github.com/manasidivate/URL-Shortener-Click-Analytics) | [Live Demo](https://url-shortener-click-analytics.onrender.com/)
+
+
 ### 2. Student Grade Management System CLI
 
 A Python command-line application for managing student records, marks, averages, grades, and reports. Improved through reusable logic, input validation, cleaner control flow, and JSON-based persistent storage.
+
+**Links:** [GitHub Repository](https://github.com/manasidivate/student-grade-management-cli)
+
 
 ## 🤝 Connect With Me
 
