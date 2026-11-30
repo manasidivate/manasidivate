@@ -3,34 +3,50 @@
 
 # Hi, I'm Manasi Divate 👋
 
-**Computer Science & Engineering Undergraduate | Artificial Intelligence & Machine Learning**
+**Computer Science Undergraduate | Software Development**
+
+*Python · Backend Development · Software Engineering*
 
 </div>
 
-I'm a Computer Science and Engineering undergraduate interested in Artificial Intelligence and its applications to real-world problems. Through projects, I have gained practical exposure to machine learning, particularly in fraud detection, feature engineering and transaction risk analysis. I'm interested in exploring intelligent systems, multimodal AI and emerging AI technologies through hands-on projects and research.
+I'm a Computer Science undergraduate with hands-on experience building software applications, particularly in Python and backend development. I enjoy understanding how applications work end-to-end and applying software engineering concepts through practical projects.
 
 ## 🎯 Areas of Interest
 
-- Artificial Intelligence and Machine Learning
-- Vision-Language Models (VLMs) and Multimodal AI
-- Visual Understanding and Image-Language Reasoning
-- Applied AI for Real-World Problems
+- Python-based application development and backend engineering
+- Building practical software solutions with clean, maintainable code
+- Software architecture and system design
 
 ## 🛠️ Technical Skills
 
-- **Programming Languages:** Python, JavaScript
-- **AI & Machine Learning:** XGBoost, scikit-learn, pandas, NumPy
-- **Backend Development:** Flask, Node.js, Express.js, REST APIs
-- **Databases:** SQLite, SQL
-- **Frontend:** HTML, CSS
-- **Tools:** Git, GitHub, VS Code
+- **Language:** Python
+- **Backend:** Flask, REST API fundamentals
+- **Databases:** PostgreSQL, MySQL, SQL
+- **ORM:** SQLAlchemy
+- **Caching & Background Processing:** Redis, Redis Queue (RQ)
+- **Development & Deployment:** Git, GitHub, Gunicorn, Supervisor
+- **Other Tools:** Docker
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### AI-Based Digital Payment Fraud and Risk Analyzer — SecureWith.AI
+### 1. URL Shortener + Click Analytics
 
-An AI-powered full-stack project that uses an XGBoost-based machine learning model to assess digital payment transaction risk. The application combines transaction and behavioural indicators to generate risk scores and support OTP-based verification workflows.
+A backend-focused web application built with Flask and PostgreSQL for URL shortening, fast redirects, asynchronous click-event processing, and per-link analytics.
 
-**Key Technologies:** Python, XGBoost, scikit-learn, Flask, Node.js, Express.js, SQLite, HTML, CSS, JavaScript.
+**Key features**
 
-**[GitHub Repository](https://github.com/manasidivate/AI_Based_Real_Time_Digital_Payment_Risk_And_Fraud_Analyzer)**
+- Unique Base62 short-code generation backed by PostgreSQL sequences
+- Redis caching for faster URL redirects
+- Asynchronous click-event processing using Redis Queue (RQ)
+- Click analytics covering total clicks, unique visitors, top countries and referrers, and trends over the last seven days
+- URL lifecycle management, including custom aliases, expiration, deactivation/reactivation, and QR code generation
+
+### 2. Student Grade Management System CLI
+
+A Python command-line application for managing student records, marks, averages, grades, and reports. Improved through reusable logic, input validation, cleaner control flow, and JSON-based persistent storage.
+
+## 🤝 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/manasi-d-648a30401/)
+
+I enjoy building practical software solutions and applying software engineering concepts through hands-on projects.
