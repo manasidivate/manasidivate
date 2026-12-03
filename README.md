@@ -11,7 +11,7 @@
 
 I'm a Computer Science and Engineering undergraduate at KLE Technological University with a strong interest in Data Analytics, Artificial Intelligence and their real-world applications. I enjoy exploring how data and intelligent systems can be used to understand problems, derive insights and develop practical solutions.
 
-I am particularly interested in Business Analytics, Data Analytics and emerging areas of Artificial Intelligence, including Multimodal AI and Vision-Language Models (VLMs). I aim to deepen my understanding of these fields through practical projects, continuous learning and research-oriented experiences.
+I am particularly interested in Business Analytics, Data Analytics and emerging areas of Artificial Intelligence, including Multimodal AI and Vision-Language Models (VLMs). I aim to deepen my understanding of these fields through practical projects, continuous learning and research.
 
 ## 🎯 Areas of Interest
 
