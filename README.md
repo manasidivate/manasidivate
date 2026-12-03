@@ -27,7 +27,7 @@ I am particularly interested in Business Analytics, Data Analytics and emerging 
 - **Programming Languages:** Python, JavaScript(basic) 
 - **AI & Machine Learning:** XGBoost, scikit-learn, pandas, NumPy
 - **Backend Development:** Flask, Node.js, Express.js, REST APIs
-- **Databases:** SQLite, SQL
+- **Databases:** SQLite, SQL, PostgreSQL
 - **Frontend:** HTML, CSS
 - **Tools:** Git, GitHub, VS Code, Overleaf
 
