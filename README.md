@@ -3,56 +3,79 @@
 
 # Hi, I'm Manasi Divate 👋
 
-**Computer Science Undergraduate | Software Development**
+**Computer Science & Engineering Undergraduate**
 
-*Python · Backend Development · Software Engineering*
+*Data Analytics · Artificial Intelligence · Multimodal AI*
 
 </div>
 
-I'm a Computer Science undergraduate with hands-on experience building software applications, particularly in Python and backend development. I enjoy understanding how applications work end-to-end and applying software engineering concepts through practical projects.
+I'm a Computer Science and Engineering undergraduate at KLE Technological University with a strong interest in Data Analytics, Artificial Intelligence and their real-world applications. I enjoy exploring how data and intelligent systems can be used to understand problems, derive insights and develop practical solutions.
+
+I am particularly interested in Business Analytics, Data Analytics and emerging areas of Artificial Intelligence, including Multimodal AI and Vision-Language Models (VLMs). I aim to deepen my understanding of these fields through practical projects, continuous learning and research-oriented experiences.
 
 ## 🎯 Areas of Interest
 
-- Python-based application development and backend engineering
-- Building practical software solutions with clean, maintainable code
-- Software architecture and system design
+- Data and Business Analytics
+- Artificial Intelligence and Machine Learning
+- Multimodal Artificial Intelligence
+- Vision-Language Models (VLMs)
+- Visual Understanding and Image-Language Reasoning
+- Applied AI for Real-World Problems
 
 ## 🛠️ Technical Skills
 
-- **Language:** Python
-- **Backend:** Flask, REST API fundamentals
-- **Databases:** PostgreSQL, MySQL, SQL
-- **ORM:** SQLAlchemy
-- **Caching & Background Processing:** Redis, Redis Queue (RQ)
-- **Development & Deployment:** Git, GitHub, Gunicorn, Supervisor
-- **Other Tools:** Docker
+- **Programming Languages:** Python, JavaScript(basic) 
+- **AI & Machine Learning:** XGBoost, scikit-learn, pandas, NumPy
+- **Backend Development:** Flask, Node.js, Express.js, REST APIs
+- **Databases:** SQLite, SQL
+- **Frontend:** HTML, CSS
+- **Tools:** Git, GitHub, VS Code, Overleaf
 
-## 🚀 Featured Projects
+## 🔬 Academic & AI/ML Project
+
+### AI-Based Real-Time Digital Payment Fraud & Risk Analyzer | SecureWith.AI
+
+An AI-based application designed to assess digital payment fraud risk using transaction and behavioural features.
+
+**Key Contributions:**
+- Developed an XGBoost-based machine learning model to assess digital payment fraud risk.
+- Implemented data preprocessing, feature engineering, model training and prediction workflows.
+- Used Python, pandas, NumPy, scikit-learn and XGBoost for the machine learning workflow.
+- Developed backend services using Flask, Node.js and Express.js to integrate machine learning predictions with the application, including transaction risk assessment and OTP-based verification.
+
+**Links:** [GitHub Repository](https://github.com/manasidivate/AI_Based_Real_Time_Digital_Payment_Risk_And_Fraud_Analyzer.git)
+
+## 💻 Additional Software Development Projects
+
+Alongside my academic interests in analytics and AI, I also enjoy building practical software applications and exploring backend development.
 
 ### 1. URL Shortener + Click Analytics
 
-A backend-focused web application built with Flask and PostgreSQL for URL shortening, fast redirects, asynchronous click-event processing, and per-link analytics.
+A backend-focused web application built with Flask and PostgreSQL for URL shortening, fast redirects, asynchronous click-event processing and per-link analytics.
 
-**Key features**
+**Key Features:**
+- Unique Base62 short-code generation backed by PostgreSQL sequences.
+- Redis caching for faster URL redirects.
+- Asynchronous click-event processing using Redis Queue (RQ).
+- Click analytics covering total clicks, unique visitors, top countries and referrers, and seven-day trends.
+- URL lifecycle management, including custom aliases, expiration, deactivation/reactivation and QR-code generation.
 
-- Unique Base62 short-code generation backed by PostgreSQL sequences
-- Redis caching for faster URL redirects
-- Asynchronous click-event processing using Redis Queue (RQ)
-- Click analytics covering total clicks, unique visitors, top countries and referrers, and trends over the last seven days
-- URL lifecycle management, including custom aliases, expiration, deactivation/reactivation, and QR code generation
+**Links:** [GitHub Repository](https://github.com/manasidivate/URL-Shortener-Click-Analytics)
 
-**Links:** [GitHub Repository](https://github.com/manasidivate/URL-Shortener-Click-Analytics) | [Live Demo](https://url-shortener-click-analytics.onrender.com/)
+### 2. Student Grade Management System (CLI)
 
+A Python command-line application for managing student records, marks, averages, grades and reports. Improved through reusable functions, input validation, error handling and JSON-based persistent storage.
 
-### 2. Student Grade Management System CLI
+**Link:** [GitHub Repository](https://github.com/manasidivate/student-grade-management-cli)
 
-A Python command-line application for managing student records, marks, averages, grades, and reports. Improved through reusable logic, input validation, cleaner control flow, and JSON-based persistent storage.
+## 📜 Certifications
 
-**Links:** [GitHub Repository](https://github.com/manasidivate/student-grade-management-cli)
-
+- Python Programming — Infosys Springboard
+- Database Management System — Great Learning Academy
+- Git Tutorial — Great Learning Academy
 
 ## 🤝 Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/manasi-d-648a30401/)
+- GitHub: [@manasidivate](https://github.com/manasidivate)
 
-I enjoy building practical software solutions and applying software engineering concepts through hands-on projects.
+I enjoy learning, exploring new technologies and building practical solutions while continuously developing my understanding of data analytics, Artificial Intelligence and software engineering.
