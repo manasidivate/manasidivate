@@ -60,7 +60,7 @@ A backend-focused web application built with Flask and PostgreSQL for URL shorte
 - Click analytics covering total clicks, unique visitors, top countries and referrers, and seven-day trends.
 - URL lifecycle management, including custom aliases, expiration, deactivation/reactivation and QR-code generation.
 
-**Links:** [GitHub Repository](https://github.com/manasidivate/URL-Shortener-Click-Analytics)
+**Links:** [GitHub Repository](https://github.com/manasidivate/URL-Shortener-Click-Analytics) | [Live Demo](https://url-shortener-click-analytics.onrender.com/)
 
 ### 2. Student Grade Management System (CLI)
 
